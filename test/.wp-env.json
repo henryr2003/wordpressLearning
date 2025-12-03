@@ -1,0 +1,3 @@
+{
+    "plugins": [".", "../todo-list", "../secondTest", "../copyright-date-block"]
+}
